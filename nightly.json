@@ -1,0 +1,18 @@
+{
+  "tag": "0.118.1-nightly.9+20a624a",
+  "version": "0.118.1-nightly.9",
+  "systems": {
+    "x86_64-linux": {
+      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.9%2B20a624a/nu-0.118.1-nightly.9-x86_64-unknown-linux-gnu.tar.gz",
+      "hash": "sha256:345f1a7aeb7d98618b33a267a7a960402ec0d8ee24f74f518e8744d6c62c7594"
+    },
+    "aarch64-linux": {
+      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.9%2B20a624a/nu-0.118.1-nightly.9-aarch64-unknown-linux-gnu.tar.gz",
+      "hash": "sha256:1617b4524948448f512c0e758d3a45dc8731a7b68e9e5da1854a2e2df1eac06d"
+    },
+    "aarch64-darwin": {
+      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.9%2B20a624a/nu-0.118.1-nightly.9-aarch64-apple-darwin.tar.gz",
+      "hash": "sha256:4063a78405f0bd2d4fe2937fb706b222349e909a24d30d8a366d13910598c219"
+    }
+  }
+}
