@@ -1,18 +1,18 @@
 {
-  "tag": "0.118.1-nightly.11+31f6e17",
-  "version": "0.118.1-nightly.11",
+  "tag": "0.118.1-nightly.12+a77dd7c",
+  "version": "0.118.1-nightly.12",
   "systems": {
     "x86_64-linux": {
-      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.11%2B31f6e17/nu-0.118.1-nightly.11-x86_64-unknown-linux-gnu.tar.gz",
-      "hash": "sha256:163d125c0cd412978d6794c73bd08ea1d105941e448a1cf0711ec1ed0c9dc0fd"
+      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.12%2Ba77dd7c/nu-0.118.1-nightly.12-x86_64-unknown-linux-gnu.tar.gz",
+      "hash": "sha256:2f93bf40e30d3140a037dfcd358a821991830374c3ec6724a9a96ae95dd80320"
     },
     "aarch64-linux": {
-      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.11%2B31f6e17/nu-0.118.1-nightly.11-aarch64-unknown-linux-gnu.tar.gz",
-      "hash": "sha256:731ef55f884d57dc684d048d7420e5714995541eddcb5d9d18dc1f4ee7898e59"
+      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.12%2Ba77dd7c/nu-0.118.1-nightly.12-aarch64-unknown-linux-gnu.tar.gz",
+      "hash": "sha256:703b14d7095f06b2d040e98705096a1f4d966646eb97c13267211dbf72baffa3"
     },
     "aarch64-darwin": {
-      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.11%2B31f6e17/nu-0.118.1-nightly.11-aarch64-apple-darwin.tar.gz",
-      "hash": "sha256:24f38861d1f9d2213c88f8ca429131c1ceaee9190465fe93b1f62cf1a823d0be"
+      "url": "https://github.com/nushell/nightly/releases/download/0.118.1-nightly.12%2Ba77dd7c/nu-0.118.1-nightly.12-aarch64-apple-darwin.tar.gz",
+      "hash": "sha256:a2cf0ee7460a3889f45ee6d25a8cb331b49790faa39027a50b3e8e7524fbcc0d"
     }
   }
 }
